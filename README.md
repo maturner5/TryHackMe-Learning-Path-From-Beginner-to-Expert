@@ -42,7 +42,7 @@ A comprehensive TryHackMe learning path with organized sections on Introductory 
 - [x]  [TryHackMe | OpenVPN](https://tryhackme.com/room/openvpn)
 - [x]  [TryHackMe | Learning Cyber Security](https://tryhackme.com/room/beginnerpathintro)
 - [x]  [TryHackMe | Starting Out In Cyber Sec](https://tryhackme.com/room/startingoutincybersec)
-- [ ]  [TryHackMe | Introductory Researching](https://tryhackme.com/room/introtoresearch)
+- [x]  [TryHackMe | Introductory Researching](https://tryhackme.com/room/introtoresearch)
 - [ ]  [TryHackMe | CC: Pen Testing](https://tryhackme.com/room/ccpentesting)
 - [ ]  [TryHackMe | Regular expressions](https://tryhackme.com/room/catregex) 
 
