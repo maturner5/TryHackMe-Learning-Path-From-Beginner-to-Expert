@@ -37,11 +37,11 @@ A comprehensive TryHackMe learning path with organized sections on Introductory 
 ---
 
 - [x]  [TryHackMe | Welcome](https://tryhackme.com/room/hello)
-- [ ]  [TryHackMe | How to use TryHackMe](https://tryhackme.com/room/howtousetryhackme)
-- [ ]  [TryHackMe | Tutorial](https://tryhackme.com/room/tutorial)
+- [x]  [TryHackMe | How to use TryHackMe](https://tryhackme.com/room/howtousetryhackme)
+- [x]  [TryHackMe | Tutorial](https://tryhackme.com/room/tutorial)
 - [x]  [TryHackMe | OpenVPN](https://tryhackme.com/room/openvpn)
 - [x]  [TryHackMe | Learning Cyber Security](https://tryhackme.com/room/beginnerpathintro)
-- [ ]  [TryHackMe | Starting Out In Cyber Sec](https://tryhackme.com/room/startingoutincybersec)
+- [x]  [TryHackMe | Starting Out In Cyber Sec](https://tryhackme.com/room/startingoutincybersec)
 - [ ]  [TryHackMe | Introductory Researching](https://tryhackme.com/room/introtoresearch)
 - [ ]  [TryHackMe | CC: Pen Testing](https://tryhackme.com/room/ccpentesting)
 - [ ]  [TryHackMe | Regular expressions](https://tryhackme.com/room/catregex) 
