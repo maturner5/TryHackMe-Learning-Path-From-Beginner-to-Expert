@@ -51,7 +51,7 @@ A comprehensive TryHackMe learning path with organized sections on Introductory 
 ---
 
 - [ ]  [TryHackMe | Learn Linux](https://tryhackme.com/room/zthlinux) <--- Room is down
-- [ ]  [TryHackMe | Linux Modules](https://tryhackme.com/room/linuxmodules) 
+- [ ]  [TryHackMe | Linux Modules](https://tryhackme.com/room/linuxmodules) <--- In Progress...
 - [x]  [TryHackMe | Linux Fundamentals Part 1](https://tryhackme.com/room/linuxfundamentalspart1)
 - [ ]  [TryHackMe | Linux Fundamentals Part 2](https://tryhackme.com/room/linuxfundamentalspart2)
 - [ ]  [TryHackMe | Linux Fundamentals Part 3](https://tryhackme.com/room/linuxfundamentalspart3)
