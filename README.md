@@ -95,7 +95,7 @@ A comprehensive TryHackMe learning path with organized sections on Introductory 
 ---
 
 - [ ]  [Hashing - Crypto 101](https://tryhackme.com/jr/hashingcrypto101)
-- [ ]  [John The Ripper](https://tryhackme.com/why-subscribe?roomCode=johntheripperbasics)
+- [ ]  [John The Ripper](https://tryhackme.com/why-subscribe?roomCode=johntheripperbasics) <--- Premium
 - [ ]  [Encryption - Crypto 101](https://tryhackme.com/jr/encryptioncrypto101)
 
 ## Shells and Privilege Escalation
