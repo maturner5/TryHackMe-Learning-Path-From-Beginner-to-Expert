@@ -119,7 +119,7 @@ A comprehensive TryHackMe learning path with organized sections on Introductory 
 
 ---
 
-- [ ]  [TryHackMe | Basic Pentesting](https://tryhackme.com/room/basicpentestingjt)
+- [x]  [TryHackMe | Basic Pentesting](https://tryhackme.com/room/basicpentestingjt)
 - [ ]  [TryHackMe | Pentesting Fundamentals](https://tryhackme.com/room/pentestingfundamentals)
 - [ ]  [TryHackMe | Principles of Security](https://tryhackme.com/room/principlesofsecurity)
 - [ ]  [TryHackMe | The Hacker Methodology](https://tryhackme.com/room/hackermethodology)
